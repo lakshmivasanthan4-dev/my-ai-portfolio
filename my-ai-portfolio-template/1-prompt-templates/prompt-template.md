@@ -19,14 +19,14 @@ FORMAT / AUDIENCE / TONE:
 ## Scores (1 to 5)
 | Tool | Version | Relevance | Format | Tone | Accuracy |
 |------|---------|-----------|--------|------|----------|
-| ChatGPT | before |  |  |  |  |
-| ChatGPT | after |  |  |  |  |
-| Gemini | before |  |  |  |  |
-| Gemini | after |  |  |  |  |
-| Claude | before |  |  |  |  |
-| Claude | after |  |  |  |  |
-| Copilot | before |  |  |  |  |
-| Copilot | after |  |  |  |  |
+| ChatGPT | before | 5 | 4 |3  |2  |
+| ChatGPT | after | 5 | 5 | 3 | 2 |
+| Gemini | before | 5 | 3 | 2 | 0 |
+| Gemini | after | 5 | 4 | 4 | 3 |
+| Claude | before | 5 | 5 | 4 | 2 |
+| Claude | after | 5 | 3 | 2 | 2 |
+| Copilot | before | 5 | 4 | 3 | 3 |
+| Copilot | after | 5 | 4 | 3 | 1 |
 
 ## Failure observed
 
